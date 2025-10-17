@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block title %}Welcome to AuthApp{% endblock %}
+
+{% block content %}
+<div class="max-w-4xl mx-auto text-center py-16">
+    <h1 class="text-5xl font-bold text-gray-800 mb-6">Welcome to AuthApp</h1>
+    <p class="text-xl text-gray-600 mb-8">A simple and secure authentication system</p>
+    
+    <div class="flex justify-center space-x-4">
+        <a href="{{ url_for('login') }}" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition duration-300">
+            Login
+        </a>
+        <a href="{{ url_for('register') }}" class="bg-white text-blue-600 border-2 border-blue-600 px-6 py-3 rounded-lg hover:bg-gray-50 transition duration-300">
+            Sign Up
+        </a>
+    </div>
+    
+    <div class="mt-16 grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-6 rounded-lg shadow-md">
+            <div class="text-blue-500 text-4xl mb-4">🔒</div>
+            <h3 class="text-xl font-semibold mb-2">Secure</h3>
+            <p class="text-gray-600">Your data is protected with industry-standard security measures.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-md">
+            <div class="text-blue-500 text-4xl mb-4">⚡</div>
+            <h3 class="text-xl font-semibold mb-2">Fast</h3>
+            <p class="text-gray-600">Lightning-fast authentication without the wait.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-md">
+            <div class="text-blue-500 text-4xl mb-4">🔄</div>
+            <h3 class="text-xl font-semibold mb-2">Easy to Use</h3>
+            <p class="text-gray-600">Simple and intuitive interface for all users.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
